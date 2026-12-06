@@ -1,0 +1,18 @@
+{
+  "name": "rubiks-cube-solver",
+  "version": "1.0.0",
+  "description": "Deterministic two-phase 3x3x3 Rubik's Cube solver for make.fun's rubiks-cube-solver-01",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "demo": "node cli.mjs \"R U R' U' F2 D' L2 B R2 U2 F' D B2\"",
+    "test": "node --test test/*.test.mjs",
+    "bench": "node bench/bench.mjs --n 100 --base 25e6 --extra 0",
+    "bench:practice": "node bench/practice.mjs"
+  }
+}
